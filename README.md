@@ -49,14 +49,29 @@ Bounded salary and cost ranges, nearly balanced training outcomes and an approxi
 
 ## Figures
 
-| Source | Figure |
-|---|---|
-| Q04 | [Monthly recorded starts and exits](charts/Q04.png) |
-| Q06 | [Performance categories within departments](charts/Q06.png) |
-| Q12 | [Low-engagement shares with 95% Wilson intervals](charts/Q12.png) |
-| Q17 | [Training outcomes by program](charts/Q17.png) |
-| Q19 | [Training spend share by program](charts/Q19.png) |
-| Q21 | [Weekly application volume](charts/Q21.png) |
+### Q04 · Monthly recorded starts and exits
+
+![Monthly recorded starts and exits](charts/Q04.png)
+
+### Q06 · Performance categories within departments
+
+![Performance categories within departments](charts/Q06.png)
+
+### Q12 · Low-engagement shares with 95% Wilson intervals
+
+![Low-engagement shares with 95% Wilson intervals](charts/Q12.png)
+
+### Q17 · Training outcomes by program
+
+![Training outcomes by program](charts/Q17.png)
+
+### Q19 · Training spend share by program
+
+![Training spend share by program](charts/Q19.png)
+
+### Q21 · Weekly application volume
+
+![Weekly application volume](charts/Q21.png)
 
 ## Validation and limitations
 
